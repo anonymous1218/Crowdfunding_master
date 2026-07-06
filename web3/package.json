@@ -1,0 +1,18 @@
+{
+  "name": "hardhat-javascript-starter",
+  "scripts": {
+    "build": "npx thirdweb@latest detect",
+    "deploy": "npx thirdweb@latest deploy -k jaIVnLLjdpJ5cb0_AjN54ccAZYSbJyDxO4V6x7pyFzgtpzNsFXa9yXjbiwMxgp6PszQnVUL-Qm2dWxCMbuDCQw",
+    "release": "npx thirdweb@latest release"
+  },
+  "devDependencies": {
+    "hardhat": "^2.10.1"
+  },
+  "dependencies": {
+    "@thirdweb-dev/contracts": "^3",
+    "dotenv": "^16.6.1",
+    "ethers": "^6.15.0",
+    "web3": "^4.16.0"
+  },
+  "type": "module"
+}
